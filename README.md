@@ -435,13 +435,12 @@ Document only activities that were actually performed using Code0.
 
 | Development Activity | AI Assistance | Independent Verification |
 |---|---|---|
-| Architecture review | Add the actual architecture feedback received from Code0. | Compare the feedback with the repository structure and source code. |
-| Backend review | Add the actual API or authentication feedback received from Code0. | Verify the relevant endpoints and authentication behavior. |
-| Database review | Add the actual MongoDB or Mongoose feedback received from Code0. | Check schemas and confirm database behavior. |
-| Frontend review | Add the actual React implementation feedback received from Code0. | Test the relevant screens and user interactions. |
-| Testing and debugging | Add the actual testing suggestions received from Code0. | Run the suggested test cases and record their outcomes. |
+| Architecture review | Recommended maintaining separation between frontend, backend, configuration, models, and API logic. Suggested keeping responsibilities modular to improve maintainability and debugging. | Reviewed the project folder structure and checked that frontend and backend responsibilities were separated. |
+| Backend review | Recommended validating incoming booking data, handling missing or invalid inputs, using consistent API error responses, and protecting administrative endpoints with authentication and authorization. | Checked the booking API using Swagger and verified booking retrieval with an authorized request. |
+| Database review | Recommended using appropriate Mongoose schemas, required-field validation, references between users and bookings, and consistent data handling. | Confirmed MongoDB connectivity, reviewed seeded records, and verified that a submitted booking was stored in the database. |
+| Frontend review | Recommended maintaining clear separation between reusable React components, API communication, authentication state, and user-facing loading or error messages. | Ran the frontend locally and tested the member booking workflow through the browser. |
+| Testing and debugging | Recommended testing successful and unsuccessful login attempts, booking submission, booking history, protected API access, and administrator booking management. | Tested the local application and checked the booking submission and administrator API workflow. |
 
-**AI Tool Usage Note:** AI-generated suggestions were treated as development assistance. Implementation decisions and final behavior should be independently reviewed and tested.
 
 ## Known Limitations
 
